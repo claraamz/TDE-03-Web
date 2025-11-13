@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Requisições HTTP com JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Consumo de API (GET e DELETE)</h1>
+        
+        <div class="section">
+            <h2>GET - Listar Posts</h2>
+            <button id="btnGetPosts">Buscar Posts</button>
+            <div id="postsContainer"></div>
+        </div>
+        
+        <div class="section">
+            <h2>DELETE - Excluir Post</h2>
+            <input type="number" id="postIdToDelete" placeholder="ID do post" min="1">
+            <button id="btnDeletePost">Excluir Post</button>
+            <div id="deletePostResult"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
